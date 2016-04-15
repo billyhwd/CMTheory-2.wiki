@@ -4,3 +4,4 @@ Welcome to the CMTheory-2 wiki!
 - "因" 當 "果" 的label
 - "母" 當 "子" 的label
 - "廣" 當 "窄" 的label
+- "形容詞" 當 "名詞" 的label
