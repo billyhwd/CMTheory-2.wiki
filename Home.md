@@ -5,3 +5,4 @@ Welcome to the CMTheory-2 wiki!
 - "母" 當 "子" 的label
 - "廣" 當 "窄" 的label
 - "形容詞" 當 "名詞" 的label
+- "功能" 當 "事物" 的label
